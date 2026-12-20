@@ -233,11 +233,8 @@
 
             <!-- Quick Scroll Buttons -->
             <div class="mt-8 flex flex-wrap justify-center gap-3">
-                <a href="#wishlist" class="px-5 py-2.5 rounded-full bg-cranberry hover:bg-cranberry-dark text-cream font-medium text-sm transition shadow-md border border-gold/20">
-                    My Wish List ↓
-                </a>
                 <a href="#memories" class="px-5 py-2.5 rounded-full bg-cream/10 hover:bg-cream/20 text-cream font-medium text-sm transition border border-cream/30">
-                    Holiday Memories ↓
+                    Holiday Coupons ↓
                 </a>
             </div>
         </div>
@@ -252,52 +249,8 @@
 
     <main class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16 space-y-20">
 
-        <!-- ==================== MY CHRISTMAS WISH LIST ==================== -->
-        <section id="wishlist" class="scroll-mt-8">
-            <div class="text-center max-w-2xl mx-auto mb-10">
-                <span class="text-cranberry font-semibold text-xs uppercase tracking-widest">Dear Santa...</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-pine mt-1">My Christmas Wish List</h2>
-                <p class="text-pine/75 mt-2 text-sm sm:text-base">
-                    Add your favorite holiday wishes below. You can check them off or remove them anytime!
-                </p>
-            </div>
-
-            <div class="max-w-2xl mx-auto bg-white rounded-3xl p-5 sm:p-8 shadow-lg border border-gold/30">
-                <!-- Add Wish Form -->
-                <form id="wishForm" class="flex flex-col sm:flex-row gap-3 mb-6">
-                    <input type="text" id="wishInput" placeholder="Write a Christmas wish (e.g., Cozy fleece blanket)..."
-                        class="flex-1 px-4 py-3 rounded-xl bg-cream border border-pine/20 text-pine placeholder:text-pine/45 focus:outline-none focus:ring-2 focus:ring-gold focus:border-transparent transition text-sm sm:text-base"
-                        maxlength="120" required>
-                    <button type="submit"
-                        class="px-6 py-3 rounded-xl bg-cranberry hover:bg-cranberry-dark text-cream font-semibold text-sm sm:text-base transition shadow-sm cursor-pointer flex items-center justify-center gap-2 shrink-0">
-                        <span>Add Wish</span>
-                        <span>🎁</span>
-                    </button>
-                </form>
-
-                <!-- Wish List Items -->
-                <ul id="wishList" class="space-y-3">
-                    <!-- Populated via JavaScript -->
-                </ul>
-
-                <!-- Empty State -->
-                <div id="emptyWishState" class="hidden text-center py-8 text-pine/55">
-                    <div class="text-4xl mb-2">✨</div>
-                    <p class="text-sm">Your wish list is empty right now. Add your first holiday wish above!</p>
-                </div>
-
-                <!-- Summary Footer -->
-                <div class="mt-6 pt-4 border-t border-cream-dark flex items-center justify-between text-xs sm:text-sm text-pine/70">
-                    <span id="wishCount">0 wishes</span>
-                    <button id="clearCompletedBtn" type="button" class="text-cranberry hover:underline font-medium cursor-pointer hidden">
-                        Clear checked items
-                    </button>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== FAVORITE HOLIDAY MEMORIES ==================== -->
-        <section id="memories" class="scroll-mt-8">
+        <!-- ==================== HOLIDAY COUPONS ==================== -->
+        <section id="coupons" class="scroll-mt-8">
             <div class="text-center max-w-2xl mx-auto mb-10">
                 <span class="text-cranberry font-semibold text-xs uppercase tracking-widest">Treasured Moments</span>
                 <h2 class="font-serif text-3xl sm:text-4xl font-bold text-pine mt-1">Favorite Holiday Memories</h2>
